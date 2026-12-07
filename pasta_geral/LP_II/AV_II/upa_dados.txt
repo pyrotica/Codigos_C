@@ -1,0 +1,5 @@
+UPA_FILAS_V1
+MEDICO;1;1;Ana Souza;Clinico Geral
+MEDICO;2;2;Carlos Lima;Pediatria
+MEDICO;3;1;Marta Reis;Ortopedia
+MEDICO;4;1;aa;as

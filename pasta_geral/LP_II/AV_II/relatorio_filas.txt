@@ -1,0 +1,9 @@
+RELATORIO DE FILAS - UPA
+ID   MEDICO                    ESPECIALIDADE          FILA
+-----------------------------------------------------------
+1    Ana Souza                 Clinico Geral          0
+2    Carlos Lima               Pediatria              0
+3    Marta Reis                Ortopedia              0
+4    aa                        as                     0
+-----------------------------------------------------------
+Total de pacientes aguardando: 0
